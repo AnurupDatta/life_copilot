@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-openai
+python-dotenv
+langchain_groq
+langchain
+langchain_core
+langchain_pinecone
+langchain_community
+sentence-transformers
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+apscheduler
+google-auth

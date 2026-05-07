@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779208948992",
+    "project_id": "life-copilot-app",
+    "storage_bucket": "life-copilot-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779208948992:android:901606f5df4e54307107e5",
+        "android_client_info": {
+          "package_name": "com.example.frontend_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxmdrzmOfrwEshqHeWW6ULxZ6O49npF4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

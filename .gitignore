@@ -1,0 +1,16 @@
+/.env
+/.sixth
+/credentials.json
+/token.json
+/venv
+/workspace
+/user_tokens
+/fontend_flutter/dart_tool
+/fontend_flutter/idea
+/fontend_flutter/build
+/fontend_flutter/.metadata
+/fontend_flutter/analysis_options.yaml
+/fontend_flutter/firebase.json
+/fontend_flutter/flutter_01.png
+/fontend_flutter/frontend_flutter.iml
+/fontend_flutter/pubspec.lock
